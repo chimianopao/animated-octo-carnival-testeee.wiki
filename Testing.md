@@ -1,5 +1,10 @@
-Install java
+#Install java
+
+open cmd.
+Type java -version.
+If not installed, abort the test.
+
 
 get latest release
 Run
-imput test cases
+input test cases
