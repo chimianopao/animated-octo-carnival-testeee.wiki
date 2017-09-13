@@ -1,6 +1,6 @@
 #Install java
 
-> java -version
+java -version
 If the message is similar to this one:
 
 > java version "1.8.0_144"
@@ -22,9 +22,9 @@ Test Cases
 
 Test Case 001
 
-Action	Expected
-Type '0' in field A	
-Type '0' in field B	A= 0,000000 B= 0,000000 SUM= 0,000000
+|Action|	|Expected|
+Type '0' in field A|	
+Type '0' in field B|	|A= 0,000000 B= 0,000000 SUM= 0,000000|
 Test Case 002
 
 Action	Expected
